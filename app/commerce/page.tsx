@@ -19,7 +19,7 @@ export default function CommercePage() {
 
           <div className="prose prose-lg dark:prose-invert max-w-none">
             <p className="text-gray-900 dark:text-white mb-8">
-              最終更新日: 2025年11月2日
+              最終更新日: 2026年1月31日
             </p>
 
             <div className="bg-white dark:bg-gray-800 rounded-lg p-8 shadow-sm border border-gray-200 dark:border-gray-700">
@@ -126,7 +126,7 @@ export default function CommercePage() {
                       デジタルコンテンツ（チケット）のため、原則として返品・返金には応じられません。<br />
                       ただし、以下の条件を満たす場合は返金対応いたします：
                       <ul className="list-disc pl-5 mt-2 space-y-1">
-                        <li>イベント開始の3日前（72時間前）までにキャンセル申請がされた場合<br />
+                        <li>参加者都合によるキャンセル申請がされた場合<br />
                           <span className="text-sm text-gray-500 dark:text-gray-500">
                             ※ プラットフォーム手数料（2.4%）、決済手数料（3.6%）、返金処理手数料（100円）を差し引いた金額を返金します
                           </span>
@@ -134,6 +134,11 @@ export default function CommercePage() {
                         <li>イベント主催者都合によりイベントが中止された場合<br />
                           <span className="text-sm text-gray-500 dark:text-gray-500">
                             ※ 参加費全額を返金します（手数料は主催者が負担）
+                          </span>
+                        </li>
+                        <li>Street Dance Navi運営都合（システム障害、サービス終了等）によりイベントへの参加が不可能となった場合<br />
+                          <span className="text-sm text-gray-500 dark:text-gray-500">
+                            ※ 参加費全額を返金します（手数料は運営が負担）
                           </span>
                         </li>
                         <li>決済エラーにより二重決済が発生した場合</li>
